@@ -72,9 +72,9 @@ type ItineraryModel = {
   model: string;
 };
 
-const DEFAULT_PRIMARY_MODEL: ItineraryModel = { provider: 'gemini', model: 'gemini-2.5-flash' };
+const DEFAULT_PRIMARY_MODEL: ItineraryModel = { provider: 'gemini', model: 'gemini-flash-latest' };
 const DEFAULT_FALLBACK_MODELS: ItineraryModel[] = [
-  { provider: 'gemini', model: 'gemini-flash-latest' },
+  { provider: 'gemini', model: 'gemini-3.6-flash' },
   { provider: 'gemini', model: 'gemini-3.1-flash-lite' },
 ];
 const RETRYABLE_STATUS_CODES = new Set([408, 409, 429, 500, 502, 503, 504]);
